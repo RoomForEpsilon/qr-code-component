@@ -52,6 +52,7 @@ main {
 
 .card {
     width: $cardMobileWidth;
+    max-width: 20rem;
     padding: 1rem 1rem 2.5rem;
     margin: 9.75rem auto 0;
     background-color: $white;
